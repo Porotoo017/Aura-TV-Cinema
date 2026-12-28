@@ -1,2 +1,7 @@
-# Aura-TV-Cinema
-Aura TV Cinema - App nativa Android TV / Chromecast con cartelera original de Hollywood y canales VIP
+# Vision-TV-Engine
+Motor de streaming nativo para Android TV/Chromecast.
+
+## Stack
+- Backend: Go (Media Middleware)
+- Player: Media3 (ExoPlayer)
+- UI: Jetpack Compose for TV
