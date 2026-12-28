@@ -18,7 +18,7 @@ class PreloadManager @Inject constructor(
 ) {
     companion object {
         private const val PREFS_NAME = "vision_tv_prefs"
-        private const val KEY_PRELOADED = "preloaded_defaults_v4_velo_cinema"
+        private const val KEY_PRELOADED = "preloaded_defaults_v5_aura_cinema"
 
         val DEFAULT_PLAYLISTS = listOf(
             "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_es.m3u" to "Samsung TV Plus Español",

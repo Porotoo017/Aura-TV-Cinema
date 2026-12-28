@@ -6,7 +6,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 /**
- * Sistema visual cinematográfico Velo TV
+ * Sistema visual cinematográfico Aura TV Cinema
  * Inspirado en plataformas OTT de alta gama: obsidiana profunda, oro champán y carmesí de emisión.
  */
 object VisionColors {

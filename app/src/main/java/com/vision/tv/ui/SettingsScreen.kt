@@ -83,7 +83,7 @@ fun SettingsScreen(
             }
 
             Text(
-                text = "Ajustes y Fuentes · Velo TV",
+                text = "Ajustes y Fuentes · Aura TV Cinema",
                 style = MaterialTheme.typography.headlineMedium,
                 fontWeight = FontWeight.ExtraBold,
                 color = VisionColors.TextPrimary

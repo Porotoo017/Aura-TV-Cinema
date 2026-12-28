@@ -93,6 +93,10 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import coil.compose.AsyncImage
 import com.vision.tv.R
+import androidx.compose.ui.platform.LocalContext
+import com.vision.tv.data.TmdbCatalogData
+import com.vision.tv.data.TmdbCatalogLoader
+import com.vision.tv.data.TmdbTitle
 import com.vision.tv.data.model.Channel
 import com.vision.tv.ui.home.HomeViewModel
 import com.vision.tv.ui.theme.VisionColors
@@ -189,6 +193,9 @@ fun HomeScreen(
     }
     val searchQuery = state.searchQuery
     var detailsTarget by remember { mutableStateOf<Pair<List<Channel>, Int>?>(null) }
+    val appContext = LocalContext.current
+    val tmdbCatalog = remember(appContext) { TmdbCatalogLoader.load(appContext) }
+    var selectedTmdbItem by remember { mutableStateOf<TmdbTitle?>(null) }
 
     val argentinaMain = remember(state.channels) {
         state.channels.filter {
@@ -327,6 +334,13 @@ fun HomeScreen(
         }
     }
 
+    selectedTmdbItem?.let { tmdbItem ->
+        TmdbDetailsDialog(
+            item = tmdbItem,
+            onDismiss = { selectedTmdbItem = null }
+        )
+    }
+
     BoxWithConstraints(
         modifier = Modifier
             .fillMaxSize()
@@ -336,7 +350,7 @@ fun HomeScreen(
 
         if (isTvLayout) {
             Row(modifier = Modifier.fillMaxSize()) {
-                VeloSidebar(
+                AuraSidebar(
                     activeSection = activeSection,
                     totalCount = state.channels.size,
                     isPreloading = state.isPreloading,
@@ -350,7 +364,7 @@ fun HomeScreen(
                         .weight(1f)
                         .fillMaxHeight()
                 ) {
-                    VeloTopBar(
+                    AuraTopBar(
                         section = activeSection,
                         searchQuery = searchQuery,
                         onSearchChange = viewModel::updateSearchQuery,
@@ -391,13 +405,15 @@ fun HomeScreen(
                         onChannelClick = onChannelClick,
                         onShowDetails = { list, idx -> detailsTarget = list to idx },
                         onToggleFavorite = viewModel::toggleFavorite,
-                        onRefresh = { viewModel.refreshCatalog(clearOld = false) }
+                        onRefresh = { viewModel.refreshCatalog(clearOld = false) },
+                        tmdbCatalog = tmdbCatalog,
+                        onSelectTmdb = { selectedTmdbItem = it }
                     )
                 }
             }
         } else {
             Column(modifier = Modifier.fillMaxSize()) {
-                VeloTopBar(
+                AuraTopBar(
                     section = activeSection,
                     searchQuery = searchQuery,
                     onSearchChange = viewModel::updateSearchQuery,
@@ -479,11 +495,13 @@ fun HomeScreen(
                         onChannelClick = onChannelClick,
                         onShowDetails = { list, idx -> detailsTarget = list to idx },
                         onToggleFavorite = viewModel::toggleFavorite,
-                        onRefresh = { viewModel.refreshCatalog(clearOld = false) }
+                        onRefresh = { viewModel.refreshCatalog(clearOld = false) },
+                        tmdbCatalog = tmdbCatalog,
+                        onSelectTmdb = { selectedTmdbItem = it }
                     )
                 }
 
-                VeloBottomNavBar(
+                AuraBottomNavBar(
                     activeSection = activeSection,
                     onSelectSection = { viewModel.selectSection(it.name) }
                 )
@@ -493,14 +511,14 @@ fun HomeScreen(
 }
 
 @Composable
-private fun VeloBrandMark(compact: Boolean = false) {
+private fun AuraBrandMark(compact: Boolean = false) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 10.dp)
     ) {
         Image(
             painter = painterResource(id = R.drawable.brand_mark),
-            contentDescription = "Velo TV",
+            contentDescription = "Aura TV Cinema",
             contentScale = ContentScale.Crop,
             modifier = Modifier
                 .size(if (compact) 30.dp else 38.dp)
@@ -508,7 +526,7 @@ private fun VeloBrandMark(compact: Boolean = false) {
         )
         Column {
             Text(
-                text = "VELO",
+                text = "AURA TV",
                 color = VisionColors.TextPrimary,
                 fontWeight = FontWeight.Black,
                 fontSize = if (compact) 15.sp else 18.sp,
@@ -516,7 +534,7 @@ private fun VeloBrandMark(compact: Boolean = false) {
                 lineHeight = if (compact) 16.sp else 19.sp
             )
             Text(
-                text = "CINE & TV",
+                text = "CINEMA PRO",
                 color = VisionColors.Gold,
                 fontWeight = FontWeight.Bold,
                 fontSize = if (compact) 8.sp else 9.sp,
@@ -528,7 +546,7 @@ private fun VeloBrandMark(compact: Boolean = false) {
 }
 
 @Composable
-private fun VeloSidebar(
+private fun AuraSidebar(
     activeSection: MagisSection,
     totalCount: Int,
     isPreloading: Boolean,
@@ -546,7 +564,7 @@ private fun VeloSidebar(
         verticalArrangement = Arrangement.spacedBy(4.dp)
     ) {
         Box(modifier = Modifier.padding(start = 6.dp, bottom = 14.dp)) {
-            VeloBrandMark(compact = false)
+            AuraBrandMark(compact = false)
         }
 
         MagisSection.entries.forEach { section ->
@@ -676,7 +694,7 @@ private fun VeloSidebar(
 }
 
 @Composable
-private fun VeloTopBar(
+private fun AuraTopBar(
     section: MagisSection,
     searchQuery: String,
     onSearchChange: (String) -> Unit,
@@ -698,7 +716,7 @@ private fun VeloTopBar(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                VeloBrandMark(compact = true)
+                AuraBrandMark(compact = true)
                 Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     Surface(
                         onClick = { if (!isPreloading) onRefresh() },
@@ -821,7 +839,7 @@ private fun VeloTopBar(
 }
 
 @Composable
-private fun VeloBottomNavBar(
+private fun AuraBottomNavBar(
     activeSection: MagisSection,
     onSelectSection: (MagisSection) -> Unit
 ) {
@@ -896,7 +914,9 @@ private fun HomeContentBody(
     onChannelClick: (List<Channel>, Int) -> Unit,
     onShowDetails: (List<Channel>, Int) -> Unit,
     onToggleFavorite: (String) -> Unit,
-    onRefresh: () -> Unit
+    onRefresh: () -> Unit,
+    tmdbCatalog: TmdbCatalogData,
+    onSelectTmdb: (TmdbTitle) -> Unit
 ) {
     val hPad = if (isCompact) 14.dp else 24.dp
 
@@ -907,7 +927,7 @@ private fun HomeContentBody(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 CircularProgressIndicator(color = VisionColors.Gold, strokeWidth = 3.dp)
-                Text("Preparando catálogo Velo TV...", color = VisionColors.TextSecondary, fontSize = 14.sp)
+                Text("Cargando Aura TV Cinema...", color = VisionColors.TextSecondary, fontSize = 14.sp)
             }
         }
         return
@@ -920,23 +940,82 @@ private fun HomeContentBody(
             verticalArrangement = Arrangement.spacedBy(24.dp)
         ) {
             item {
-                HollywoodHeroCarousel(
-                    isCompact = isCompact,
-                    onPlayTarget = { section ->
-                        val target = when (section) {
-                            MagisSection.MOVIES -> movieChannels
-                            MagisSection.SPORTS -> sportsChannels
-                            MagisSection.SERIES -> seriesChannels
-                            MagisSection.DOCS -> docsChannels
-                            MagisSection.ANIME -> animeChannels
-                            else -> argentinaMain
+                if (tmdbCatalog.featured.isNotEmpty()) {
+                    TmdbHeroCarousel(
+                        items = tmdbCatalog.featured,
+                        isCompact = isCompact,
+                        onSelectDetails = onSelectTmdb,
+                        onGoLiveTv = {
+                            if (argentinaMain.isNotEmpty()) onChannelClick(argentinaMain, 0)
+                            else onSelectSection(MagisSection.ARGENTINA)
                         }
-                        if (target.isNotEmpty()) onChannelClick(target, 0) else onSelectSection(section)
-                    },
-                    onExploreSection = onSelectSection
-                )
+                    )
+                } else {
+                    HollywoodHeroCarousel(
+                        isCompact = isCompact,
+                        onPlayTarget = { section ->
+                            val target = when (section) {
+                                MagisSection.MOVIES -> movieChannels
+                                MagisSection.SPORTS -> sportsChannels
+                                MagisSection.SERIES -> seriesChannels
+                                MagisSection.DOCS -> docsChannels
+                                MagisSection.ANIME -> animeChannels
+                                else -> argentinaMain
+                            }
+                            if (target.isNotEmpty()) onChannelClick(target, 0) else onSelectSection(section)
+                        },
+                        onExploreSection = onSelectSection
+                    )
+                }
             }
-
+            if (tmdbCatalog.movies.isNotEmpty()) {
+                item {
+                    TmdbPosterRowSection(
+                        title = "Estrenos en Cines",
+                        subtitle = "Cartelera real · TMDB es-AR · Sinopsis y tráiler oficial",
+                        items = tmdbCatalog.movies.take(14),
+                        isCompact = isCompact,
+                        horizontalPad = hPad,
+                        onSelect = onSelectTmdb
+                    )
+                }
+            }
+            if (tmdbCatalog.series.isNotEmpty()) {
+                item {
+                    TmdbPosterRowSection(
+                        title = "Series en Tendencia",
+                        subtitle = "Las más vistas ahora · Plataformas oficiales en Argentina",
+                        items = tmdbCatalog.series.take(14),
+                        isCompact = isCompact,
+                        horizontalPad = hPad,
+                        onSelect = onSelectTmdb
+                    )
+                }
+            }
+            if (tmdbCatalog.movies.size > 14) {
+                item {
+                    TmdbPosterRowSection(
+                        title = "Películas Populares",
+                        subtitle = "Selección editorial con posters reales en alta definición",
+                        items = tmdbCatalog.movies.drop(14),
+                        isCompact = isCompact,
+                        horizontalPad = hPad,
+                        onSelect = onSelectTmdb
+                    )
+                }
+            }
+            if (tmdbCatalog.series.size > 14) {
+                item {
+                    TmdbPosterRowSection(
+                        title = "Series en Emisión & Aclamadas",
+                        subtitle = "Estrenos semanales y clásicos mejor valorados",
+                        items = tmdbCatalog.series.drop(14),
+                        isCompact = isCompact,
+                        horizontalPad = hPad,
+                        onSelect = onSelectTmdb
+                    )
+                }
+            }
             if (argentinaMain.isNotEmpty()) {
                 item {
                     CategoryRowSection(
@@ -1113,6 +1192,28 @@ private fun HomeContentBody(
             }
         } else null
 
+        if (searchQuery.isBlank() && activeSection == MagisSection.MOVIES && tmdbCatalog.movies.isNotEmpty()) {
+            TmdbPosterRowSection(
+                title = "Cartelera Cine (TMDB)",
+                subtitle = "Tocá cualquier póster para ver sinopsis, rating y tráiler oficial",
+                items = tmdbCatalog.movies,
+                isCompact = true,
+                horizontalPad = hPad,
+                onSelect = onSelectTmdb
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+        }
+        if (searchQuery.isBlank() && activeSection == MagisSection.SERIES && tmdbCatalog.series.isNotEmpty()) {
+            TmdbPosterRowSection(
+                title = "Series en Tendencia (TMDB)",
+                subtitle = "Tocá cualquier póster para ver sinopsis, dónde verla y tráiler oficial",
+                items = tmdbCatalog.series,
+                isCompact = true,
+                horizontalPad = hPad,
+                onSelect = onSelectTmdb
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+        }
         if (filterOptions != null) {
             val (labels, statePair) = filterOptions
             val (selectedLabel, onPick) = statePair
@@ -1189,7 +1290,7 @@ private fun HomeContentBody(
                 itemsIndexed(displayedList, key = { _, ch -> ch.id }) { idx, channel ->
                     val cardIsVod = channel.group.orEmpty().contains("VOD", ignoreCase = true)
                     if (cardIsVod) {
-                        VeloVodCard(
+                        AuraVodCard(
                             channel = channel,
                             isFavorite = favoriteIds.contains(channel.id),
                             modifier = Modifier.fillMaxWidth(),
@@ -1198,7 +1299,7 @@ private fun HomeContentBody(
                             onToggleFavorite = { onToggleFavorite(channel.id) }
                         )
                     } else {
-                        VeloLiveCard(
+                        AuraLiveCard(
                             channel = channel,
                             isFavorite = favoriteIds.contains(channel.id),
                             modifier = Modifier.fillMaxWidth(),
@@ -1465,7 +1566,7 @@ private fun CategoryRowSection(
         ) {
             itemsIndexed(channels, key = { _, ch -> ch.id }) { idx, channel ->
                 if (isVodStyle && channel.group.orEmpty().contains("VOD", ignoreCase = true)) {
-                    VeloVodCard(
+                    AuraVodCard(
                         channel = channel,
                         isFavorite = favoriteIds.contains(channel.id),
                         modifier = Modifier.width(if (isCompact) 200.dp else 240.dp),
@@ -1474,7 +1575,7 @@ private fun CategoryRowSection(
                         onToggleFavorite = { onToggleFavorite(channel.id) }
                     )
                 } else {
-                    VeloLiveCard(
+                    AuraLiveCard(
                         channel = channel,
                         isFavorite = favoriteIds.contains(channel.id),
                         modifier = Modifier.width(if (isCompact) 150.dp else 178.dp),
@@ -1489,7 +1590,7 @@ private fun CategoryRowSection(
 }
 
 @Composable
-private fun VeloVodCard(
+private fun AuraVodCard(
     channel: Channel,
     isFavorite: Boolean,
     modifier: Modifier = Modifier,
@@ -1645,7 +1746,7 @@ private fun VeloVodCard(
 }
 
 @Composable
-private fun VeloLiveCard(
+private fun AuraLiveCard(
     channel: Channel,
     isFavorite: Boolean,
     modifier: Modifier = Modifier,

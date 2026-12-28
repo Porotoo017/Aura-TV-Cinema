@@ -1,0 +1,1501 @@
+{
+  "updatedAt": "2026-12-28T13:43:34.418Z",
+  "source": "TMDB (es-AR)",
+  "featured": [
+    {
+      "id": 1003596,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Vengadores: Doomsday",
+      "originalTitle": "Avengers: Doomsday",
+      "overview": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nmEtVZZVtjZV5rOJ3CwUSqD98Zc.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "rating": 6.6,
+      "year": "2026",
+      "releaseDate": "2026-12-16",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "trailerKey": "Za9hdie_SPg",
+      "providers": []
+    },
+    {
+      "id": 1170608,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Dune: Parte tres",
+      "originalTitle": "Dune: Part Three",
+      "overview": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "rating": 7.4,
+      "year": "2026",
+      "releaseDate": "2026-12-15",
+      "genres": [
+        "Ciencia ficción",
+        "Drama",
+        "Acción"
+      ],
+      "trailerKey": "qdfXYN5kMBY",
+      "providers": []
+    },
+    {
+      "id": 1457866,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Las nuevas desventuras de Cliff Booth",
+      "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "rating": 7.4,
+      "year": "2026",
+      "releaseDate": "2026-11-24",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "trailerKey": "fJH-wfSXnWg",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 1567605,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "originalTitle": "Ebenezer",
+      "overview": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "rating": 7.5,
+      "year": "2026",
+      "releaseDate": "2026-11-11",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "trailerKey": "H8awcDUhl84",
+      "providers": []
+    },
+    {
+      "id": 1300968,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "rating": 7.6,
+      "year": "2026",
+      "releaseDate": "2026-11-18",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "trailerKey": "71wxo7pAKVE",
+      "providers": []
+    },
+    {
+      "id": 1248832,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Digger",
+      "originalTitle": "Digger",
+      "overview": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "rating": 7.4,
+      "year": "2026",
+      "releaseDate": "2026-09-28",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "trailerKey": "xU2jWSsaWY0",
+      "providers": []
+    },
+    {
+      "id": 1562642,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Soldado fantasma",
+      "originalTitle": "Ghost Soldier",
+      "overview": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "rating": 7.7,
+      "year": "2026",
+      "releaseDate": "2026-11-04",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "trailerKey": "UKaWzMf9Ybc",
+      "providers": []
+    },
+    {
+      "id": 969681,
+      "mediaType": "movie",
+      "category": "Estrenos Destacados",
+      "title": "Spider-Man: Brand New Day",
+      "originalTitle": "Spider-Man: Brand New Day",
+      "overview": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "rating": 8.4,
+      "year": "2026",
+      "releaseDate": "2026-07-29",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "trailerKey": "o8EccyRIwQQ",
+      "providers": [
+        "MovistarTV",
+        "HBO Max"
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "id": 693134,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Dune: Parte dos",
+      "originalTitle": "Dune: Part Two",
+      "overview": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "rating": 8.1,
+      "year": "2024",
+      "releaseDate": "2024-02-29",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "trailerKey": "nWzes49-2DA",
+      "providers": [
+        "MovistarTV",
+        "HBO Max",
+        "Universal+ Amazon Channel",
+        "Apple TV Store"
+      ]
+    },
+    {
+      "id": 438631,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Dune",
+      "originalTitle": "Dune",
+      "overview": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "rating": 7.8,
+      "year": "2021",
+      "releaseDate": "2021-10-14",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "trailerKey": "kPjOcWHVNGo",
+      "providers": [
+        "MovistarTV",
+        "HBO Max",
+        "Universal+ Amazon Channel",
+        "Apple TV Store"
+      ]
+    },
+    {
+      "id": 656908,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Ramayana: El Nacimiento de una Leyenda",
+      "originalTitle": "रामायणम्",
+      "overview": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+      "rating": 7.5,
+      "year": "2026",
+      "releaseDate": "2026-11-26",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "trailerKey": "tPf0_b026Ck",
+      "providers": []
+    },
+    {
+      "id": 1286656,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Yo soy Rocky",
+      "originalTitle": "I Play Rocky",
+      "overview": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "rating": 8.1,
+      "year": "2026",
+      "releaseDate": "2026-11-19",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "trailerKey": "JtkPJREm_9o",
+      "providers": []
+    },
+    {
+      "id": 1765072,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Puedes verlo todo",
+      "originalTitle": "You Can See Everything",
+      "overview": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
+      "rating": 8.2,
+      "year": "2026",
+      "releaseDate": "2026-11-26",
+      "genres": [
+        "Documental"
+      ],
+      "trailerKey": "-B-gh1BlS4w",
+      "providers": []
+    },
+    {
+      "id": 508,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Love Actually",
+      "originalTitle": "Love Actually",
+      "overview": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "rating": 7.1,
+      "year": "2026",
+      "releaseDate": "2026-12-10",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "trailerKey": "r3mJrSA1x5s",
+      "providers": [
+        "Amazon Prime Video",
+        "Universal+ Amazon Channel",
+        "Sony One Amazon Channel",
+        "Filmelier Plus Amazon Channel"
+      ]
+    },
+    {
+      "id": 1538497,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Hechizo: Bienvenidos a Hexe",
+      "originalTitle": "Hexed",
+      "overview": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "rating": 6.5,
+      "year": "2026",
+      "releaseDate": "2026-11-26",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía"
+      ],
+      "trailerKey": "wkr5TpxKOTw",
+      "providers": []
+    },
+    {
+      "id": 1400336,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Ahora los suegros son ellos",
+      "originalTitle": "Focker In-Law",
+      "overview": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "rating": 6.9,
+      "year": "2026",
+      "releaseDate": "2026-11-26",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "trailerKey": "j0MROuSV-pA",
+      "providers": []
+    },
+    {
+      "id": 1078446,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Noche de paz 2",
+      "originalTitle": "Violent Night 2",
+      "overview": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "rating": 7.1,
+      "year": "2026",
+      "releaseDate": "2026-12-03",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "trailerKey": "kAExvESKk1c",
+      "providers": []
+    },
+    {
+      "id": 1408207,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Año Cero: El Nacimiento De Cristo",
+      "originalTitle": "Zero A.D.: The Birth of Christ",
+      "overview": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban. Una épica sobre el nacimiento de la esperanza, y sobre la familia que la hizo posible.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lvjc7XyWjtoQS5voetpbJc5SDWq.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+      "rating": 7.8,
+      "year": "2026",
+      "releaseDate": "2026-12-03",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "trailerKey": "lRF1Etsd4wo",
+      "providers": []
+    },
+    {
+      "id": 670,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Old Boy",
+      "originalTitle": "올드보이",
+      "overview": "Sin tener idea de cómo llegó a ser encarcelado, drogado y torturado durante 15 años, un hombre desesperado busca vengarse de sus captores.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/45kRW1xgTq3QrZltL9mY9e9iYkH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+      "rating": 8.2,
+      "year": "2005",
+      "releaseDate": "2005-11-10",
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "trailerKey": "-W8cPij0HgA",
+      "providers": [
+        "MUBI",
+        "MUBI Amazon Channel"
+      ]
+    },
+    {
+      "id": 1379486,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Victorian Psycho",
+      "originalTitle": "Victorian Psycho",
+      "overview": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "rating": 6.1,
+      "year": "2026",
+      "releaseDate": "2026-12-03",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "trailerKey": "sDiFol_2j2I",
+      "providers": []
+    },
+    {
+      "id": 1452168,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Behemoth!",
+      "originalTitle": "Behemoth!",
+      "overview": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+      "rating": 7,
+      "year": "2026",
+      "releaseDate": "2026-12-03",
+      "genres": [
+        "Música",
+        "Drama"
+      ],
+      "trailerKey": "6WsEIbus8AY",
+      "providers": []
+    },
+    {
+      "id": 848700,
+      "mediaType": "movie",
+      "category": "En Cines Ahora",
+      "title": "Minotauro",
+      "originalTitle": "Minotaure",
+      "overview": "Rusia, 2022. Gleb, director y dueño de una exitosa empresa, debe enfrentarse a una creciente presión corporativa y a un mundo cada vez más inestable. El colapso de su cuidadosamente ordenada vida le precipita hacia la violencia.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/luzXXqXcfSn9VfTSAZnxmqf488W.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+      "rating": 7.4,
+      "year": "2026",
+      "releaseDate": "2026-11-19",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Suspense"
+      ],
+      "trailerKey": "Gn_fnZku2XU",
+      "providers": []
+    },
+    {
+      "id": 1620334,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "La venganza",
+      "originalTitle": "Zemsta",
+      "overview": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "rating": 5,
+      "year": "2026",
+      "releaseDate": "2026-12-23",
+      "genres": [
+        "Comedia",
+        "Suspense",
+        "Crimen"
+      ],
+      "trailerKey": "",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 1145110,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "किंग",
+      "originalTitle": "किंग",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "rating": 5.9,
+      "year": "2026",
+      "releaseDate": "2026-12-23",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "trailerKey": "6AEju7_sZxg",
+      "providers": []
+    },
+    {
+      "id": 771,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "Solo en casa",
+      "originalTitle": "Home Alone",
+      "overview": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "rating": 7.5,
+      "year": "1990",
+      "releaseDate": "1990-11-16",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "trailerKey": "dzdpqRGA1qc",
+      "providers": [
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": 940009,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "Ray Gunn",
+      "originalTitle": "Ray Gunn",
+      "overview": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "rating": 7.9,
+      "year": "2026",
+      "releaseDate": "2026-12-18",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Crimen"
+      ],
+      "trailerKey": "ZZzWGZgrsFY",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 1368337,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "La Odisea",
+      "originalTitle": "The Odyssey",
+      "overview": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "rating": 8,
+      "year": "2026",
+      "releaseDate": "2026-07-16",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "trailerKey": "X9nUrOnHlz0",
+      "providers": [
+        "Apple TV Store",
+        "MovistarTV",
+        "Amazon Video"
+      ]
+    },
+    {
+      "id": 1260649,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "Jumanji: Mundo abierto",
+      "originalTitle": "Jumanji: Open World",
+      "overview": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "rating": 6.8,
+      "year": "2027",
+      "releaseDate": "2027-01-01",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Fantasía"
+      ],
+      "trailerKey": "5cbwuO5ZM_w",
+      "providers": []
+    },
+    {
+      "id": 1623160,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "En nombre de otro",
+      "originalTitle": "En nombre de otro",
+      "overview": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "rating": 7.8,
+      "year": "2026",
+      "releaseDate": "2026-12-11",
+      "genres": [
+        "Misterio",
+        "Suspense",
+        "Crimen"
+      ],
+      "trailerKey": "XZ2y5S_ShFc",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 755898,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "La guerra de los mundos",
+      "originalTitle": "War of the Worlds",
+      "overview": "Will Radford, un destacado analista de ciberseguridad, pasa sus días rastreando posibles amenazas a la seguridad nacional a través de un programa de vigilancia masiva. Un ataque de una entidad desconocida le lleva a cuestionarse si el gobierno le está ocultando algo a él... y al resto del mundo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fjgSlNGECNgVeMJaOdDAXmGh7ZM.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+      "rating": 4,
+      "year": "2025",
+      "releaseDate": "2025-07-29",
+      "genres": [
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "trailerKey": "d9erkpdh5o0",
+      "providers": [
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "id": 671,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "Harry Potter y la piedra filosofal",
+      "originalTitle": "Harry Potter and the Philosopher's Stone",
+      "overview": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "rating": 7.9,
+      "year": "2001",
+      "releaseDate": "2001-11-29",
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "trailerKey": "WE4AJuIvG1Y",
+      "providers": [
+        "Amazon Prime Video",
+        "MovistarTV",
+        "HBO Max",
+        "Apple TV Store"
+      ]
+    },
+    {
+      "id": 1421903,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "Licantropo",
+      "originalTitle": "Werwulf",
+      "overview": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "rating": 7.6,
+      "year": "2027",
+      "releaseDate": "2027-01-21",
+      "genres": [
+        "Terror"
+      ],
+      "trailerKey": "m7oRH0jExvI",
+      "providers": []
+    },
+    {
+      "id": 1003598,
+      "mediaType": "movie",
+      "category": "Películas Populares",
+      "title": "Vengadores: Secret Wars",
+      "originalTitle": "Avengers: Secret Wars",
+      "overview": "Segunda de las dos películas de Los Vengadores para la Fase 6 del MCU.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
+      "rating": 0,
+      "year": "2027",
+      "releaseDate": "2027-12-16",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "trailerKey": "",
+      "providers": []
+    }
+  ],
+  "series": [
+    {
+      "id": 224377,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Harry Potter",
+      "originalTitle": "Harry Potter",
+      "overview": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "rating": 7.9,
+      "year": "2026",
+      "releaseDate": "2026-12-25",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "trailerKey": "1_INwOr_gS8",
+      "providers": [
+        "MovistarTV",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": 259909,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Dexter: Resurrección",
+      "originalTitle": "Dexter: Resurrection",
+      "overview": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "rating": 8.6,
+      "year": "2025",
+      "releaseDate": "2025-07-13",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "trailerKey": "84o1Q6fB20k",
+      "providers": [
+        "Paramount Plus",
+        "MovistarTV",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel"
+      ]
+    },
+    {
+      "id": 337372,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Eşref Tek",
+      "originalTitle": "Eşref Tek",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "rating": 8.9,
+      "year": "2026",
+      "releaseDate": "2026-12-15",
+      "genres": [
+        "Drama"
+      ],
+      "trailerKey": "McbQb0OTFLI",
+      "providers": []
+    },
+    {
+      "id": 82596,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Emily en París",
+      "originalTitle": "Emily in Paris",
+      "overview": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "rating": 7.5,
+      "year": "2020",
+      "releaseDate": "2020-10-02",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "trailerKey": "xvr9bY_LnQk",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 296244,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Frisco King",
+      "originalTitle": "Frisco King",
+      "overview": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "rating": 8.2,
+      "year": "2026",
+      "releaseDate": "2026-12-18",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "trailerKey": "s3EPaBCzwXM",
+      "providers": [
+        "Paramount Plus",
+        "MovistarTV",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel"
+      ]
+    },
+    {
+      "id": 254630,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "12 12 12",
+      "originalTitle": "12 12 12",
+      "overview": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "rating": 6.1,
+      "year": "2026",
+      "releaseDate": "2026-11-12",
+      "genres": [
+        "Action & Adventure",
+        "Crimen",
+        "Drama"
+      ],
+      "trailerKey": "pWdt8WMCqnc",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ]
+    },
+    {
+      "id": 256726,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "A paso lento e intenso",
+      "originalTitle": "천천히 강렬하게",
+      "overview": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/6OxqITejrxUF0VaxuzGxeieBZD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+      "rating": 8.1,
+      "year": "2026",
+      "releaseDate": "2026-12-11",
+      "genres": [
+        "Drama"
+      ],
+      "trailerKey": "jotnnMcKTBU",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 292741,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Nocturno",
+      "originalTitle": "Nocturne",
+      "overview": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "rating": 7.5,
+      "year": "2026",
+      "releaseDate": "2026-10-29",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "trailerKey": "AaEy1f2Dgys",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ]
+    },
+    {
+      "id": 64840,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Señal",
+      "originalTitle": "시그널",
+      "overview": "Signal: El pasado y el presente se fusionan a través de un potente walkie-talkie. Park Hae Young (Lee Je Hoon) es un teniente de policía experto en perfiles criminales. Hae Young entró a trabajar como policía a pesar de de desconfiar profundamente de ellos luego de un evento traumático en su niñez. Cuando él era niño, su amiga Yoon Jung fue secuestrada y posteriormente la encontraron muerta. Hae Young miró a una mujer recoger a Yoon Jung en la escuela el día en que ella desapareció, pero los policías no le creyeron y determinaron que un hombre se la había llevado. El caso sigue sin ser resuelto hasta el día de hoy. Ahora, Hae Young trabaja en la misma estación de policía donde él trató de que los investigadores le creyeran cuando era niño, entonces un día sale de la estación y escucha que alguien le habla, mira a su alrededor y encuentra un walkie-talkie donde se escucha la voz del detective Lee Jae Han (Cho Jin Woong) que lo llama. Pero Jae Han pertenece a varias décadas atrás y está investigando la muerte de Yoon Jung, la amiga de Young. Cha Soo Hyun (Kim Hye Soo) era un novato en la época de Jae Han y ahora es un experimentado detective. ¿Podrá este inesperado trío trabajar conjuntamente para solucionar antiguos casos sin resolver comunicándose a través del walkie-talkie?",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "rating": 8.1,
+      "year": "2016",
+      "releaseDate": "2016-01-22",
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Sci-Fi & Fantasy"
+      ],
+      "trailerKey": "JnX9ctyNrAI",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Tencent Video"
+      ]
+    },
+    {
+      "id": 73223,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Black Clover",
+      "originalTitle": "ブラッククローバー",
+      "overview": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "rating": 8.5,
+      "year": "2017",
+      "releaseDate": "2017-10-03",
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "trailerKey": "ECzE-AJ682I",
+      "providers": []
+    },
+    {
+      "id": 224021,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Los crímenes de Åre",
+      "originalTitle": "Åremorden",
+      "overview": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/qlAayjAAB4VN9K7IatbHZ2jUFoW.jpg",
+      "rating": 6.7,
+      "year": "2025",
+      "releaseDate": "2025-02-06",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "trailerKey": "BY7ChjDm0GY",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 153312,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Tulsa King",
+      "originalTitle": "Tulsa King",
+      "overview": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "rating": 8.3,
+      "year": "2022",
+      "releaseDate": "2022-11-13",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "trailerKey": "AxL5v7q76sA",
+      "providers": [
+        "Paramount Plus",
+        "MovistarTV",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel"
+      ]
+    },
+    {
+      "id": 107113,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Solo asesinatos en el edificio",
+      "originalTitle": "Only Murders in the Building",
+      "overview": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "rating": 8.4,
+      "year": "2021",
+      "releaseDate": "2021-08-31",
+      "genres": [
+        "Comedia",
+        "Misterio",
+        "Crimen"
+      ],
+      "trailerKey": "kmgT20OXV1o",
+      "providers": [
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": 171802,
+      "mediaType": "tv",
+      "category": "Series en Tendencia",
+      "title": "Blade Runner 2099",
+      "originalTitle": "Blade Runner 2099",
+      "overview": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "rating": 6.6,
+      "year": "2026",
+      "releaseDate": "2026-11-24",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "trailerKey": "xVWVXv5u9Hg",
+      "providers": [
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "id": 33238,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Running Man",
+      "originalTitle": "런닝맨",
+      "overview": "Running Man es un espectáculo de variedades de Corea del Sur transmitido desde el 11 de julio de 2010 hasta ahora a través de SBS. El programa forma parte de la formación de \"Good Sunday\". El programa fue creado por Jo Hyo-jin, Kim Joo-hyung y Im Hyung-taek.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+      "rating": 8.1,
+      "year": "2010",
+      "releaseDate": "2010-07-11",
+      "genres": [
+        "Comedia",
+        "Reality"
+      ],
+      "trailerKey": "v90RObJapJI",
+      "providers": [
+        "OnDemandKorea"
+      ]
+    },
+    {
+      "id": 11890,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Goede Tijden, Slechte Tijden",
+      "originalTitle": "Goede Tijden, Slechte Tijden",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/zODSh29kHeo4CFzD2JWqlVmYU3K.jpg",
+      "rating": 4.8,
+      "year": "1990",
+      "releaseDate": "1990-10-01",
+      "genres": [
+        "Soap"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 2661,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Kamen Rider",
+      "originalTitle": "仮面ライダー",
+      "overview": "Cada temporada de Kamen Rider presenta una historia diferente con personajes y tramas independientes, aunque todas siguen un esquema similar. El protagonista suele ser un motorista que por diversos medios, la mayor de las veces tecnológicos y a veces mágicos o combinación de ambos según la temporada, se transforma, siempre utilizando la frase Henshin (\"transformación\") en un superhéroe llamado Kamen Rider con un traje blindado y una máscara que generalmente está decorada recordando a un insecto.En unas temporadas hay un solo Kamen Rider, mientras que en otras hay dos o más, habiendo algunas que presentan más de diez Riders diferentes. Estos Riders luchan contra enemigos diversos o incluso a veces entre ellos. Los poderes del Kamen Rider siempre tienen un origen estrechamente relacionado con  los villanos, pero usa esos poderes para el bien en lugar de para el mal, y esta relación se convierte en fuente de conflictos argumentales según la temporada.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/usLRh1bcbL0Q9X8zf6rL4OV1qrA.jpg",
+      "rating": 6.4,
+      "year": "1971",
+      "releaseDate": "1971-04-03",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "trailerKey": "FY4TBfTLPEM",
+      "providers": []
+    },
+    {
+      "id": 22980,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Watch What Happens Live with Andy Cohen",
+      "originalTitle": "Watch What Happens Live with Andy Cohen",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+      "rating": 4.9,
+      "year": "2009",
+      "releaseDate": "2009-07-16",
+      "genres": [
+        "Talk",
+        "Comedia"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 72879,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Demain nous appartient",
+      "originalTitle": "Demain nous appartient",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zd4wQCN8rOC8zNd12IU2PLiRACx.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
+      "rating": 6.1,
+      "year": "2017",
+      "releaseDate": "2017-07-17",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Soap"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 2224,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "The Daily Show",
+      "originalTitle": "The Daily Show",
+      "overview": "Presentado por el humorista Jon Stewart, es el formato de sátira política más popular de la televisión norteamericana. Ha estado en antena en Comedy Central desde 1996 y ha ganado 18 Primetime Emmys. Se autodefine como un programa de noticias falso y enfoca su particular punto de vista en la actualidad, las noticias, los personajes políticos y de los medios de comunicación fundamentalmente con el objetivo de hacer reír. Generalmente el show comienza con un monólogo de Jon Stewart relacionado con los principales titulares de la actualidad. Después de este monólogo da paso a sus numerosos corresponsales y finalmente suele acabar con una entrevista a un personaje conocido.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+      "rating": 6.4,
+      "year": "1996",
+      "releaseDate": "1996-07-22",
+      "genres": [
+        "News",
+        "Comedia"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 206559,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Binnelanders",
+      "originalTitle": "Binnelanders",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3bzECfllho8PphdYujLUIuhncJD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
+      "rating": 5.5,
+      "year": "2005",
+      "releaseDate": "2005-10-13",
+      "genres": [
+        "Soap"
+      ],
+      "trailerKey": "Uegxh8K8g3E",
+      "providers": []
+    },
+    {
+      "id": 4656,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Raw",
+      "originalTitle": "Raw",
+      "overview": "La innovadora serie de la WWE, con gran cantidad de Superstars, ofrece acción en directo, drama y una condición física inigualable todas las semanas.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+      "rating": 6.7,
+      "year": "1993",
+      "releaseDate": "1993-01-11",
+      "genres": [
+        "Reality"
+      ],
+      "trailerKey": "FVO6mUQMon8",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 112470,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Aquí todo empieza",
+      "originalTitle": "Ici tout commence",
+      "overview": "Aquí empieza todo nos traslada hasta el prestigioso instituto gastronómico Auguste Armand, en la Camarga francesa. Allí, los alumnos del instituto, los profesores y el personal deberán hacer frente a la dura competencia de la escuela, los problemas, vidas y relaciones de cada uno.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/klq78nWeO12aUVzKIn1Az2vfIAF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
+      "rating": 6.7,
+      "year": "2020",
+      "releaseDate": "2020-11-02",
+      "genres": [
+        "Soap",
+        "Drama"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 3034,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Tatort",
+      "originalTitle": "Tatort",
+      "overview": "La serie policiaca más longeva y famosa de Alemania, un clásico que lleva desde los años setenta enganchando a varias generaciones.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/A4iwF1mpDq8HScQ3MZMhMJuT93k.jpg",
+      "rating": 6.2,
+      "year": "1970",
+      "releaseDate": "1970-11-29",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 40663,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "相棒",
+      "originalTitle": "相棒",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lahVy2ZYCDrVc5Rhgj1qqq4WIau.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/xkRI8RfjnMTDn8d9otLYneMzsJx.jpg",
+      "rating": 7.5,
+      "year": "2002",
+      "releaseDate": "2002-10-09",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 235484,
+      "mediaType": "tv",
+      "category": "Series en Emisión",
+      "title": "Suidooster",
+      "originalTitle": "Suidooster",
+      "overview": "Sinopsis disponible próximamente en español.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sS0N6EfeaeykTpvVwIDEtB07SNr.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ynd225o8GuCahYGjHtFdEt8Xizm.jpg",
+      "rating": 7,
+      "year": "2015",
+      "releaseDate": "2015-11-16",
+      "genres": [
+        "Soap"
+      ],
+      "trailerKey": "",
+      "providers": []
+    },
+    {
+      "id": 312359,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Dragon Ball Super: Beerus",
+      "originalTitle": "ドラゴンボール超 ビルス",
+      "overview": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "rating": 9.6,
+      "year": "2026",
+      "releaseDate": "2026-10-11",
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "trailerKey": "lJMXyiENRAM",
+      "providers": [
+        "Netflix",
+        "Disney Plus",
+        "Crunchyroll",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": 276161,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Así aprenderás",
+      "originalTitle": "참교육",
+      "overview": "Unos inspectores insólitos entran en escena en los colegios, con lecciones duras de las que no aparecen en los libros de texto, para acabar con las reiteradas faltas de respeto.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/lG83nWVT7cHl3nSxonaYhOjqyWH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg",
+      "rating": 9.3,
+      "year": "2026",
+      "releaseDate": "2026-06-05",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Comedia"
+      ],
+      "trailerKey": "LdezlX84py0",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 299167,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Rancho Dutton",
+      "originalTitle": "Dutton Ranch",
+      "overview": "Rip y Beth Dutton están construyendo una nueva vida en el sur de Texas junto al joven Carter, pero la promesa de un futuro lejos de Yellowstone choca con duras realidades y con un rancho rival que no se detendrá ante nada para proteger su imperio.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wrzFFYIPuFAENuTpuPWuxwEXg6t.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
+      "rating": 9.1,
+      "year": "2026",
+      "releaseDate": "2026-05-15",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "trailerKey": "k6cjKNZBQ1M",
+      "providers": [
+        "Paramount Plus",
+        "MovistarTV",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel"
+      ]
+    },
+    {
+      "id": 1396,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Breaking Bad",
+      "originalTitle": "Breaking Bad",
+      "overview": "Un profesor de química con cáncer terminal se asocia con un exalumno suyo para fabricar y vender metanfetamina a fin de que su familia no pase apuros económicos.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+      "rating": 9,
+      "year": "2008",
+      "releaseDate": "2008-01-20",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "trailerKey": "V8WQhxHEmMc",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 278573,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "La corona perfecta",
+      "originalTitle": "21세기 대군부인",
+      "overview": "En una Corea moderna con una monarquía constitucional, una heredera de Chaebol y un príncipe impotente contraen un matrimonio por contrato, descubriendo el amor y el coraje mientras enfrentan barreras sociales y cicatrices personales.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/51EIbzw2pvsi73UXGtuHaZGJfQa.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/6ekykPwvAywJRjFEnUoCFWTO9O3.jpg",
+      "rating": 8.9,
+      "year": "2026",
+      "releaseDate": "2026-04-10",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "trailerKey": "MOXFNE9x1G4",
+      "providers": [
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": 229544,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Among Us",
+      "originalTitle": "Among Us",
+      "overview": "Los excéntricos y monocromáticos tripulantes de una nave que transporta chatarra por la galaxia deben descubrir a un impostor antes de ser víctimas de sus malvados planes.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/o2BNRptz61KZZM9GokIH1lla5Zz.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
+      "rating": 8.9,
+      "year": "2026",
+      "releaseDate": "2026-06-05",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Misterio"
+      ],
+      "trailerKey": "sxIxOZnkPoc",
+      "providers": [
+        "Paramount Plus",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel"
+      ]
+    },
+    {
+      "id": 85077,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "The Chosen (Los elegidos)",
+      "originalTitle": "The Chosen",
+      "overview": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "rating": 8.9,
+      "year": "2019",
+      "releaseDate": "2019-04-21",
+      "genres": [
+        "Action & Adventure",
+        "Familia",
+        "Drama"
+      ],
+      "trailerKey": "4d7VG2A3C8w",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "id": 214999,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "La buena mala madre",
+      "originalTitle": "나쁜 엄마",
+      "overview": "Un trágico accidente deja a un ambicioso fiscal con las facultades mentales de un niño. A partir de entonces, él y su madre se ven obligados a reconstruir su relación.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/u1UNXBnDFgDJrN36uckz1ffh3sF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/zOZqdv7UTc2sP2Tu5Cxj8j1M2r8.jpg",
+      "rating": 8.9,
+      "year": "2023",
+      "releaseDate": "2023-04-26",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "trailerKey": "wyk2FtMAXfY",
+      "providers": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": 279246,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "La emperatriz divorciada",
+      "originalTitle": "재혼 황후",
+      "overview": "Navier, la querida emperatriz del Imperio Oriental, gobierna junto al emperador Sovieshu. Pero cuando Sovieshu se enamora de una esclava fugitiva y pide el divorcio, Navier accede con la condición de poder volver a casarse con su rival, el príncipe Heinrey del Reino Occidental.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+      "rating": 8.8,
+      "year": "2026",
+      "releaseDate": "2026-11-03",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "trailerKey": "-122X-3s_tw",
+      "providers": [
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": 209867,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Frieren: Tras finalizar el viaje",
+      "originalTitle": "葬送のフリーレン",
+      "overview": "La maga Frieren formaba parte del grupo del héroe Himmel, quienes derrotaron al Rey Demonio tras un viaje de 10 años y devolvieron la paz al reino. Frieren es una elfa de más de mil años de vida, así que al despedirse de Himmel y sus compañeros promete que regresará para verlos y parte de viaje sola. Al cabo de cincuenta años, Frieren cumple su promesa y acude a visitar a Himmel y al resto. Aunque ella no ha cambiado, Himmel y los demás han envejecido y están en el final de sus vidas. Cuando Himmel muere, Frieren se arrepiente de no haber pasado más tiempo a su lado conociéndolo, así que emprende un viaje para conocer mejor a sus antiguos compañeros, a las personas y descubrir más del mundo.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3NyQpXmkaBVWgYM8miDHEFqGMCB.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
+      "rating": 8.8,
+      "year": "2023",
+      "releaseDate": "2023-09-29",
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "trailerKey": "yPdhJDWjpv0",
+      "providers": [
+        "Netflix",
+        "Crunchyroll",
+        "HBO Max",
+        "Crunchyroll Amazon Channel"
+      ]
+    },
+    {
+      "id": 273240,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Off Campus",
+      "originalTitle": "Off Campus",
+      "overview": "Hannah Wells hace un trato con el capitán de hockey Garrett Graham: ella le da clase de filosofía y él la ayuda a conquistar al chico que le gusta. Su acuerdo se convierte en una auténtica conexión cuando ambos se enfrentan a su pasado.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pI4sEVVbswtyOL2uaFxZs2tPOnQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
+      "rating": 8.8,
+      "year": "2026",
+      "releaseDate": "2026-05-13",
+      "genres": [
+        "Drama"
+      ],
+      "trailerKey": "k7DeTvQIXZQ",
+      "providers": [
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "id": 259666,
+      "mediaType": "tv",
+      "category": "Series Aclamadas",
+      "title": "Nadie nos va a extrañar",
+      "originalTitle": "Nadie nos va a extrañar",
+      "overview": "Son los años 90 y cinco pringados dirigen un negocio ilegal en su instituto: venden trabajos y deberes a sus compañeros. La ventaja es que nadie sospecha nunca de los empollones. El negocio les reporta dinero y popularidad, pero las hormonas y una muerte inesperada amenazan con estropearlo todo. Si el negocio se acaba, su futuro y su amistad corren peligro.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/nBOfmrGBQucUT0kzWJowLT3CpeR.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/398I0eYBCuLdsvqYNmFRHbZeUoE.jpg",
+      "rating": 8.8,
+      "year": "2024",
+      "releaseDate": "2024-08-09",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "trailerKey": "1F40LN4XkPQ",
+      "providers": [
+        "Amazon Prime Video"
+      ]
+    }
+  ]
+}

@@ -3,6 +3,8 @@ package com.vision.tv.player
 import android.content.Context
 import android.net.Uri
 import androidx.annotation.OptIn
+import androidx.media3.common.AudioAttributes
+import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
@@ -20,6 +22,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -49,11 +52,16 @@ class PlayerController @Inject constructor(
     private var exoPlayer: ExoPlayer? = null
     private var trackSelector: DefaultTrackSelector? = null
     private var retryJob: Job? = null
+    private var watchdogJob: Job? = null
     private var currentUrl: String? = null
     private var hasRenderedFirstFrame = false
     private var currentQualityLabel = ""
     private var retryCount = 0
-    private val maxRetries = 2
+    private val maxRetries = 3
+
+    private var lastObservedPositionMs = -1L
+    private var lastAdvanceTimeMs = 0L
+    private var bufferingStartedAtMs = 0L
 
     private val _state = MutableStateFlow<PlayerState>(PlayerState.Idle)
     val state: StateFlow<PlayerState> = _state.asStateFlow()
@@ -83,26 +91,37 @@ class PlayerController @Inject constructor(
         val dataSourceFactory = createDataSourceFactory()
         val selector = DefaultTrackSelector(context)
         trackSelector = selector
+
+        // LoadControl balanceado y liviano: arranque agil sin micro-cortes ni congelamientos
         val loadControl = DefaultLoadControl.Builder()
             .setBufferDurationsMs(
-                8_000,  // minBufferMs
-                20_000, // maxBufferMs
-                250,    // bufferForPlaybackMs -> arranque rapido (~0.25s)
-                800     // bufferForPlaybackAfterRebufferMs
+                10_000, // minBufferMs
+                28_000, // maxBufferMs
+                1_500,  // bufferForPlaybackMs (evita tildes por buffer de 250ms)
+                3_000   // bufferForPlaybackAfterRebufferMs
             )
             .setPrioritizeTimeOverSizeThresholds(true)
             .setBackBuffer(2_000, false)
+            .build()
+
+        val audioAttrs = AudioAttributes.Builder()
+            .setUsage(C.USAGE_MEDIA)
+            .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
             .build()
 
         return ExoPlayer.Builder(context)
             .setTrackSelector(selector)
             .setMediaSourceFactory(DefaultMediaSourceFactory(dataSourceFactory))
             .setLoadControl(loadControl)
+            .setAudioAttributes(audioAttrs, true)
+            .setHandleAudioBecomingNoisy(true)
             .build()
             .also { player ->
                 player.addListener(object : Player.Listener {
                     override fun onRenderedFirstFrame() {
                         hasRenderedFirstFrame = true
+                        bufferingStartedAtMs = 0L
+                        lastAdvanceTimeMs = System.currentTimeMillis()
                         _state.value = PlayerState.Ready(currentQualityLabel)
                     }
 
@@ -122,7 +141,7 @@ class PlayerController @Inject constructor(
 
                     override fun onPlayerError(error: PlaybackException) {
                         Timber.e(error, "Error: ${error.errorCodeName}")
-                        handleError(error)
+                        handleError(error.errorCodeName)
                     }
 
                     override fun onPlaybackStateChanged(playbackState: Int) {
@@ -130,10 +149,16 @@ class PlayerController @Inject constructor(
                             _state.value = PlayerState.Idle
                             return
                         }
+                        val now = System.currentTimeMillis()
                         _state.value = when (playbackState) {
                             Player.STATE_IDLE -> PlayerState.Idle
-                            Player.STATE_BUFFERING -> PlayerState.Buffering(isInitialLoad = !hasRenderedFirstFrame)
+                            Player.STATE_BUFFERING -> {
+                                if (bufferingStartedAtMs == 0L) bufferingStartedAtMs = now
+                                PlayerState.Buffering(isInitialLoad = !hasRenderedFirstFrame)
+                            }
                             Player.STATE_READY -> {
+                                bufferingStartedAtMs = 0L
+                                lastAdvanceTimeMs = now
                                 if (retryCount > 0) retryCount = 0
                                 PlayerState.Ready(currentQualityLabel)
                             }
@@ -143,6 +168,43 @@ class PlayerController @Inject constructor(
                     }
                 })
             }
+    }
+
+    private fun startWatchdog() {
+        watchdogJob?.cancel()
+        watchdogJob = scope.launch {
+            while (isActive) {
+                delay(2_500L)
+                val player = exoPlayer ?: continue
+                val url = currentUrl ?: continue
+                if (!player.playWhenReady) continue
+                val now = System.currentTimeMillis()
+
+                // 1) Buffering congelado mas de 9 segundos
+                if (player.playbackState == Player.STATE_BUFFERING &&
+                    bufferingStartedAtMs > 0L &&
+                    now - bufferingStartedAtMs > 9_000L
+                ) {
+                    Timber.w("Watchdog: buffering congelado en $url, reconectando...")
+                    bufferingStartedAtMs = 0L
+                    handleError("STREAM_STALLED")
+                    continue
+                }
+
+                // 2) Imagen congelada en STATE_READY sin avanzar posicion por mas de 11 segundos
+                if (player.playbackState == Player.STATE_READY && player.isPlaying) {
+                    val pos = player.currentPosition
+                    if (pos != lastObservedPositionMs) {
+                        lastObservedPositionMs = pos
+                        lastAdvanceTimeMs = now
+                    } else if (lastAdvanceTimeMs > 0L && now - lastAdvanceTimeMs > 11_000L) {
+                        Timber.w("Watchdog: frame congelado en $url, reconectando...")
+                        lastAdvanceTimeMs = now
+                        handleError("FRAME_FROZEN")
+                    }
+                }
+            }
+        }
     }
 
     fun getPlayer(): ExoPlayer {
@@ -172,6 +234,9 @@ class PlayerController @Inject constructor(
         currentUrl = url
         hasRenderedFirstFrame = false
         currentQualityLabel = ""
+        lastObservedPositionMs = -1L
+        lastAdvanceTimeMs = System.currentTimeMillis()
+        bufferingStartedAtMs = System.currentTimeMillis()
         _state.value = PlayerState.Buffering(isInitialLoad = true)
 
         val player = getPlayer()
@@ -183,14 +248,17 @@ class PlayerController @Inject constructor(
         }
         player.prepare()
         player.playWhenReady = true
+        startWatchdog()
     }
 
     fun stop() {
         retryJob?.cancel()
+        watchdogJob?.cancel()
         retryCount = 0
         currentUrl = null
         hasRenderedFirstFrame = false
         currentQualityLabel = ""
+        bufferingStartedAtMs = 0L
         exoPlayer?.apply {
             playWhenReady = false
             stop()
@@ -201,6 +269,7 @@ class PlayerController @Inject constructor(
 
     fun release() {
         retryJob?.cancel()
+        watchdogJob?.cancel()
         currentUrl = null
         scope.coroutineContext[Job]?.cancel()
         exoPlayer?.release()
@@ -210,20 +279,23 @@ class PlayerController @Inject constructor(
     }
 
     @OptIn(UnstableApi::class)
-    private fun handleError(error: PlaybackException) {
+    private fun handleError(reason: String) {
         val url = currentUrl ?: return
         if (retryCount >= maxRetries) {
-            _state.value = PlayerState.Error(error.errorCodeName)
+            watchdogJob?.cancel()
+            _state.value = PlayerState.Error(reason)
             return
         }
         retryCount++
-        val backoffMs = min(2_000L, 400L * 2.0.pow(retryCount - 1).toLong())
+        val backoffMs = min(2_500L, 600L * 2.0.pow(retryCount - 1).toLong())
         _state.value = PlayerState.Retrying(retryCount, maxRetries)
         retryJob?.cancel()
         retryJob = scope.launch {
             delay(backoffMs)
             if (currentUrl == url) {
                 hasRenderedFirstFrame = false
+                bufferingStartedAtMs = System.currentTimeMillis()
+                lastAdvanceTimeMs = System.currentTimeMillis()
                 val player = getPlayer()
                 player.stop()
                 player.clearMediaItems()
