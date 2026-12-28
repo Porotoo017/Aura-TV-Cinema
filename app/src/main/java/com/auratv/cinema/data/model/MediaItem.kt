@@ -53,9 +53,9 @@ object CinemaCatalog {
     val liveChannels = listOf(
         MediaItem(
             id = "ch_espn",
-            title = "ESPN Premium HD",
+            title = "ESPN Premium",
             overview = "Fútbol argentino en vivo, Copa Libertadores y eventos deportivos internacionales 24/7 sin cortes.",
-            posterUrl = "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
+            posterUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/ESPN_wordmark.svg/800px-ESPN_wordmark.svg.png",
             backdropUrl = "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1200&auto=format&fit=crop",
             releaseDate = "2026",
             voteAverage = 9.5,
@@ -64,9 +64,9 @@ object CinemaCatalog {
         ),
         MediaItem(
             id = "ch_tyc",
-            title = "TyC Sports HD",
+            title = "TyC Sports",
             overview = "Toda la pasión del deporte nacional, selección argentina y partidos en alta definición.",
-            posterUrl = "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=600&auto=format&fit=crop",
+            posterUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/TyC_Sports_logo.svg/800px-TyC_Sports_logo.svg.png",
             backdropUrl = "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?q=80&w=1200&auto=format&fit=crop",
             releaseDate = "2026",
             voteAverage = 9.4,
@@ -75,9 +75,9 @@ object CinemaCatalog {
         ),
         MediaItem(
             id = "ch_hbo",
-            title = "HBO VIP Movies",
+            title = "HBO Premium",
             overview = "Estrenos de cine de taquilla y series originales sin cortes comerciales.",
-            posterUrl = "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=600&auto=format&fit=crop",
+            posterUrl = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/HBO_logo.svg/800px-HBO_logo.svg.png",
             backdropUrl = "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop",
             releaseDate = "2026",
             voteAverage = 9.6,
